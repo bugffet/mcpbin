@@ -10,6 +10,16 @@ uv sync
 
 ## Usage
 
+### Claude Code
+
+Add the hosted mcpbin server to Claude Code:
+
+```bash
+claude mcp add --scope local --transport http mcpbin https://mcpbin.fastmcp.app/mcp
+```
+
+### Local Development
+
 ```bash
 make dev
 ```
